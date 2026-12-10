@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Olivia — CS undergraduate in Beijing building and evaluating small LLM systems. Portfolio, project notes, and failure analysis."
+    />
+    <title>Olivia — Applied AI Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">OT</span>
+        <span>Olivia</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#log">Log</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">CS undergraduate · Beijing · class of 2028</p>
+        <h1>
+          Ship small.
+          <span>Measure everything.</span>
+        </h1>
+        <p class="hero-copy">
+          I'm learning applied AI engineering by building small systems with
+          real users — and documenting the evaluation, cost, and failure cases,
+          not just the demo.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">See what I'm building</a>
+          <a class="button secondary" href="#log">Read the log</a>
+        </div>
+        <dl class="proof-strip" aria-label="Current focus">
+          <div>
+            <dt>Focus</dt>
+            <dd>Applied AI + evaluation</dd>
+          </div>
+          <div>
+            <dt>Building</dt>
+            <dd>Document Q&amp;A for research reading</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Beijing · open to global internships</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>One project at a time.</h2>
+          <p>
+            I don't publish a project card until it has real users, an
+            evaluation set, and an honest failure write-up. The first one is in
+            progress.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-number">01 / IN PROGRESS · DEC 2026</div>
+            <div>
+              <h3>Document Q&amp;A for research reading</h3>
+              <p>
+                Lab mates skim dozens of papers a week and still miss the
+                passage they need. Generic chat tools answer without citations
+                and fail silently. I'm building PDF ingestion, hybrid
+                retrieval, and cited answers — measured against a 50-question
+                evaluation set.
+              </p>
+              <p>
+                <strong>Next milestone:</strong> five user interviews and a
+                20-question evaluation set by 2027-01-05.
+              </p>
+            </div>
+            <a class="text-link" href="#" aria-disabled="true">
+              Case study coming soon
+            </a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02 / THE BAR</div>
+            <div>
+              <h3>No demo without evidence</h3>
+              <p>
+                Every project here will include the user and the problem, a
+                live demo, an evaluation set and result, the failure cases,
+                cost and latency, and how to run it. If it isn't there, it
+                isn't done.
+              </p>
+            </div>
+            <a class="text-link" href="#about">How I work</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section split">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Learning in public, with evidence.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm a computer science undergraduate in Beijing, class of 2028. I'm
+            working toward applied AI engineering — the part where a system has
+            to survive real users, not just a demo.
+          </p>
+          <p>
+            Right now I'm learning how to define a useful problem, build a
+            reliable system, evaluate its failures, and explain the result in
+            plain language. I publish the work, including what didn't work.
+          </p>
+          <ul class="skill-list" aria-label="Current technical focus">
+            <li>Python</li>
+            <li>LLM applications</li>
+            <li>Evaluation</li>
+            <li>SQL</li>
+            <li>Git + Linux</li>
+            <li>Product discovery</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="log" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Learning log</p>
+          <h2>What changed this month?</h2>
+          <p>
+            A short record of judgment and progress. Updated after milestones,
+            not after every tutorial.
+          </p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12">2026.12</time>
+            <div>
+              <h3>Starting in public</h3>
+              <p>
+                Set up this site and a public GitHub profile. Interviewing lab
+                mates to define the first project, and writing the evaluation
+                plan before writing code.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's compare notes on useful AI products.</h2>
+        <p>
+          I'm looking for a 2027 summer internship in applied AI. If your team
+          works on evaluation, RAG, or AI products, I'd like to hear how you
+          ship. The best way to reach me is GitHub.
+        </p>
+        <div class="contact-links">
+          <a class="button primary" href="https://github.com/OliviaTop">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Olivia. Built with semantic HTML and CSS.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
